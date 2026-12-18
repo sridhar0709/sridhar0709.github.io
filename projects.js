@@ -19,17 +19,11 @@ const projects = [
 ['INTELLENZA 2K26','Web','intellenza-2k26','HTML · CSS · JavaScript','Symposium website','I designed and deployed a glass-style symposium site with event details, interactive sections and registration information.'],
 ['Reception kiosk','Web','intellenza-ai-kiosk','HTML · Mobile web','Prototype','A phone-first reception experience for visitors to INTELLENZA 2K26 that avoids paid API dependencies.'],
 ['Symposium 2K26','Web','Symposium_2k26','Web design','Event archive','A separate collection of website assets and development work for the 2026 symposium.'],
-['Wedding invitation','Web','Wedding-invitation-','Web design','Invitation','A digital wedding invitation designed for sharing through a browser.'],
-['Portfolio studies','Web','project','HTML · CSS','Personal site','An earlier portfolio exploring how to present my background and project work online.'],
 ['Neonatal monitoring','Hardware','Neonatal','ESP8266 · Arduino','IoT prototype','A sensor prototype combining temperature and vital-sign readings. I experimented with an OLED display, buzzer and fan relay. The linked repository documents the software prototype.','An educational prototype with no clinical validation.'],
 ['Attendance API','Apps','face-attendance-server','Flask · Python','Backend service','An attendance storage service with local tests and a health endpoint.'],
 ['SmartAttendance','Concepts','','Android · Firebase','System design','A hybrid design for barcode and face-based attendance. Timetable-aware class selection connects a scan to the appropriate session. Parent alerts are planned.'],
 ['SatQuery AI','Concepts','','Remote sensing · AI','SIH 2026 concept','A vision-language assistant proposed for SIH26167. It would route optical, radar and paired satellite imagery to specialist models and summarize evidence with confidence scores.'],
 ['DroidLink','Concepts','','Android · Windows · VPN','Concept','A proposal for monitoring devices, sharing notifications and controlling connected devices over a private VPN.'],
-['Machine learning practicals','Coursework','MLP-PRACTICAL','Jupyter Notebook','Lab work','A collection of practical notebook exercises from my machine learning coursework.'],
-['Machine learning assignments','Coursework','SRIDHAR_R_MLP_ASSIGNMENTS','Machine learning','Coursework','My academic assignment archive for machine learning practice.'],
 ['Academic analytics dashboard','Concepts','','Power BI · Firebase','Concept','I designed a reporting concept for faculty to compare attendance and academic performance indicators in one view.'],
-['Git fundamentals','Coursework','skills-introduction-to-git','Git','Guided exercise','My practice repository for the GitHub Skills introduction to Git.'],
-['GitHub fundamentals','Coursework','skills-introduction-to-github','GitHub','Guided exercise','My working copy of the GitHub Skills introductory workflow exercise.']
 ];
 

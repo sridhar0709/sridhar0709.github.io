@@ -74,7 +74,7 @@ function describe(el){
  if(el.matches('article'))return el.querySelector('h3').textContent+' at '+el.lastChild.textContent+'. '+el.querySelector('small').textContent;
  if(el.matches('.bio'))return 'I’m studying Artificial Intelligence and Data Science at Shreenivasa Engineering College. I graduate in 2027.';
  if(el.matches('#contact h2,.email'))return 'I’m open to opportunities in data science and analytics. You can reach me by email or on LinkedIn.';
- if(el.matches('#work h2'))return 'Explore my work in data, apps, web design and hardware, along with my concepts and coursework.';
+ if(el.matches('#work h2'))return 'Explore my work in data, apps, web design and hardware, along with my design concepts.';
  if(el.matches('p'))return el.innerText;
  return intro
 }
