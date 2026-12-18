@@ -49,12 +49,13 @@ $('#prev').onclick=()=>shift(-1);$('#next').onclick=()=>shift(1);function label(
 cv.onpointermove=e=>{rx=e.offsetX/cv.clientWidth*2-1;ry=e.offsetY/cv.clientHeight*2-1};cv.onpointerleave=()=>rx=ry=0;
 new IntersectionObserver(es=>shown=es[0].isIntersecting).observe(cv);onresize=resize;resize();requestAnimationFrame(tick);
 function plot(i){
+const repo=projects[i][2];
 let data={
-0:['Daily error · units, lower is better',['Weekly baseline',13.33],['Ridge regression',9.85]],
-2:['Churn by contract · %',['Monthly',38.89],['One year',8.41],['Two years',4.93]],
-4:['Conversion rate · %',['Control',11.80],['Offer',13.03]],
-5:['ROC AUC · higher is better',['Reference',0.826],['Shifted cohort',0.534]]
-}[i];if(!data)return '';let [title,...rows]=data,max=i===5?1:Math.max(...rows.map(r=>r[1]));
+'demand-forecasting':['Daily error · units, lower is better',['Weekly baseline',13.33],['Ridge regression',9.85]],
+'customer-churn-analysis':['Churn by contract · %',['Monthly',38.89],['One year',8.41],['Two years',4.93]],
+'offer-experiment':['Conversion rate · %',['Control',11.80],['Offer',13.03]],
+'model-drift-monitoring':['ROC AUC · higher is better',['Reference',0.826],['Shifted cohort',0.534]]
+}[repo];if(!data)return '';let [title,...rows]=data,max=repo==='model-drift-monitoring'?1:Math.max(...rows.map(r=>r[1]));
 return '<figure><small>'+title+'</small>'+rows.map(([name,val])=>'<label>'+name+'<strong>'+val+'</strong></label><aside><i style="width:'+val/max*100+'%"></i></aside>').join('')+'<figcaption>Simulated data</figcaption></figure>'}
 
 const voice=$('#voice'),bubble=$('#caption'),guide=$('#guide'),synth=window.speechSynthesis;
@@ -74,7 +75,7 @@ function describe(el){
  if(el.matches('article'))return el.querySelector('h3').textContent+' at '+el.lastChild.textContent+'. '+el.querySelector('small').textContent;
  if(el.matches('.bio'))return 'I’m studying Artificial Intelligence and Data Science at Shreenivasa Engineering College. I graduate in 2027.';
  if(el.matches('#contact h2,.email'))return 'I’m open to opportunities in data science and analytics. You can reach me by email or on LinkedIn.';
- if(el.matches('#work h2'))return 'Explore my work in data, apps, web design and hardware, along with my design concepts.';
+ if(el.matches('#work h2'))return 'Start with my demand forecast, sales dashboard and customer churn analysis. You can also filter by data science, analytics, apps or web development.';
  if(el.matches('p'))return el.innerText;
  return intro
 }
